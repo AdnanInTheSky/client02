@@ -1,7 +1,5 @@
 ---
-title: >-
-  𝗝𝗼𝗶𝗻 𝘁𝗵𝗲 𝗬𝗖𝗜 𝗕𝗮𝗻𝗴𝗹𝗮𝗱𝗲𝘀𝗵 𝗧𝗲𝗮𝗺 𝗮𝘀 𝗮𝗻
-  𝗘𝘅𝗲𝗰𝘂𝘁𝗶𝘃𝗲 𝗠𝗲𝗺𝗯𝗲𝗿!
+title: JOIN THE YCI BANGLADESH TEAM AS AN EXECUTIVE MEMBER!
 date: 2026-12-30
 image: /content/images/938213975_122208093914879118_7622691374463766380_n.jpg
 ---
