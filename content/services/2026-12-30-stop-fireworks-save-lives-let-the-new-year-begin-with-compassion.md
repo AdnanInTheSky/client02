@@ -18,7 +18,3 @@ Celebration should never mean ignoring another person's right to health, safety 
 We can welcome the New Year in many meaningful ways: spending time with loved ones, helping those in need and making commitments to a better society. Fireworks are not essential to celebration; compassion, kindness and shared happiness are far more meaningful.
 
 As we welcome another year, let us remember that the true beauty of celebration lies not in how brightly we illuminate the sky, but in how thoughtfully we protect the lives around us.
-
-Md. Sayedur Rahman 
-
-Student, IDMVS, University of Dhaka.
