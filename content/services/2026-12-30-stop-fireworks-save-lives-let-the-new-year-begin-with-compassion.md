@@ -1,7 +1,7 @@
 ---
 title: "Stop Fireworks, Save Lives: Let the New Year Begin with Compassion"
 rank: 13
-image: /content/images/WhatsApp Image 2026-12-30 at 22.27.09.jpeg
+image: /content/images/WhatsApp Image 2026-12-30 at 22.53.04.jpeg
 date: 2026-12-30
 author: "Md. Sayedur Rahman "
 ---
